@@ -15,6 +15,8 @@
 
 Reel Time is a web application for comparing movie franchises on a shared chronological release timeline. Select two franchises to see how their release histories line up, including crossover films that belong to both.
 
+You can [see a demo of the web app here.](https://tmcausla.github.io/reel-time/)
+
 Built with JavaScript, Go, and PostgreSQL.
 
 ## Motivation
