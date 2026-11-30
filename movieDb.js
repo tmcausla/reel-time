@@ -991,13 +991,13 @@ const movieDb = [
     },
     {
         title: "Batman v Superman: Dawn of Justice",
-        franchise: ["Batman", "Superman", "DCEU"],
+        franchise: ["Batman", "Superman"],
         director: "Zack Snyder",
         releaseDate: "2016-03-19"
     },
     {
         title: "Justice League",
-        franchise: ["Batman", "Superman", "DCEU"],
+        franchise: ["Batman", "Superman"],
         director: "Zack Snyder",
         releaseDate: "2017-11-13"
     },

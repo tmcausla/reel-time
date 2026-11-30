@@ -40,6 +40,7 @@ func main() {
 
 	fileServer := http.FileServer(http.Dir("../public"))
 	http.Handle("/", fileServer)
-	
+
+	log.Println("serving Reel Time at http://localhost:8080")
 	log.Fatal(http.ListenAndServe(":8080", nil))
 }
