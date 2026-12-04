@@ -1033,25 +1033,25 @@ const movieDb = [
     },
     {
         title: "Spider-Man: Homecoming",
-        franchise: ["Spider-Man", "MCU"],
+        franchise: ["Spider-Man", "Marvel Cinematic Universe"],
         director: "Jon Watts",
         releaseDate: "2017-06-28"
     },
     {
         title: "Spider-Man: Far From Home",
-        franchise: ["Spider-Man", "MCU"],
+        franchise: ["Spider-Man", "Marvel Cinematic Universe"],
         director: "Jon Watts",
         releaseDate: "2019-06-26"
     },
     {
         title: "Spider-Man: No Way Home",
-        franchise: ["Spider-Man", "MCU"],
+        franchise: ["Spider-Man", "Marvel Cinematic Universe"],
         director: "Jon Watts",
         releaseDate: "2021-12-13"
     },
     {
         title: "Spider-Man: Brand New Day",
-        franchise: ["Spider-Man", "MCU"],
+        franchise: ["Spider-Man", "Marvel Cinematic Universe"],
         director: "Destin Daniel Cretton",
         releaseDate: "2026-07-27"
     },
@@ -1507,7 +1507,7 @@ const movieDb = [
     },
     {
         title: "The Muppet Christmas Carol",
-        franchise: ["The Muppets"],
+        franchise: ["The Muppets", "Charles Dickens' A Christmas Carol"],
         director: "Brian Henson",
         releaseDate: "1992-12-11"
     },
@@ -2389,7 +2389,7 @@ const movieDb = [
     },
     {
         title: "Deadpool & Wolverine",
-        franchise: ["X-Men", "MCU"],
+        franchise: ["X-Men", "Marvel Cinematic Universe"],
         director: "Shawn Levy",
         releaseDate: "2024-06-22"
     },
@@ -2863,13 +2863,13 @@ const movieDb = [
     },
     {
         title: "House of Frankenstein",
-        franchise: ["Universal Classic Monsters", "Frankenstein"],
+        franchise: ["Universal Classic Monsters", "Frankenstein", "Dracula", "Wolf Man"],
         director: "Erle C. Kenton",
         releaseDate: "1944-12-15"
     },
     {
         title: "House of Dracula",
-        franchise: ["Universal Classic Monsters", "Dracula"],
+        franchise: ["Universal Classic Monsters", "Dracula", "Frankenstein", "Wolf Man"],
         director: "Erle C. Kenton",
         releaseDate: "1945-12-07"
     },
@@ -3310,7 +3310,775 @@ const movieDb = [
         franchise: ["Sharknado"],
         director: "Anthony C. Ferrante",
         releaseDate: "2018-08-19"
-    }
+    },
+    {
+        title: "The Lego Movie",
+        franchise: ["Lego"],
+        director: "Phil Lord & Christopher Miller",
+        releaseDate: "2014-02-07",
+    },
+    {
+        title: "The Lego Movie 2: The Second Part",
+        franchise: ["Lego"],
+        director: "Mike Mitchell",
+        releaseDate: "2019-02-08",
+    },
+    {
+        title: "The Lego Batman Movie",
+        franchise: ["Lego", "Batman"],
+        director: "Chris McKay",
+        releaseDate: "2017-02-10",
+    },
+    {
+        title: "The Lego Ninjago Movie",
+        franchise: ["Lego"],
+        director: "Bob Logan, Paul Fisher, Charlie Bean",
+        releaseDate: "2017-09-22",
+    },
+    {
+        title: "Jumanji",
+        franchise: ["Jumanji"],
+        director: "Joe Johnston",
+        releaseDate: "1995-12-15",
+    },
+    {
+        title: "Zathura: A Space Adventure",
+        franchise: ["Jumanji"],
+        director: "Jon Favreau",
+        releaseDate: "2005-11-11",
+    },
+    {
+        title: "Jumanji: Welcome to the Jungle",
+        franchise: ["Jumanji"],
+        director: "Jake Kasdan",
+        releaseDate: "2017-12-20",
+    },
+    {
+        title: "Jumanji: The Next Level",
+        franchise: ["Jumanji"],
+        director: "Jake Kasdan",
+        releaseDate: "2019-12-13",
+    },
+    {
+        title: "Jumanji: Open World",
+        franchise: ["Jumanji"],
+        director: "Jake Kasdan",
+        releaseDate: "2026-12-25",
+    },
+    {
+        title: "Space Jam",
+        franchise: ["Looney Tunes"],
+        director: "Joe Pytka",
+        releaseDate: "1996-11-15",
+    },
+    {
+        title: "Looney Tunes: Back in Action",
+        franchise: ["Looney Tunes"],
+        director: "Joe Dante",
+        releaseDate: "2003-11-14",
+    },
+    {
+        title: "Space Jam: A New Legacy",
+        franchise: ["Looney Tunes"],
+        director: "Malcolm D. Lee",
+        releaseDate: "2021-07-16",
+    },
+    {
+        title: "The Day the Earth Blew Up",
+        franchise: ["Looney Tunes"],
+        director: "Pete Browngardt",
+        releaseDate: "2025-03-14",
+    },
+    {
+        title: "Coyote vs. Acme",
+        franchise: ["Looney Tunes"],
+        director: "Dave Green",
+        releaseDate: "2026-08-28",
+    },
+    {
+        title: "Hey There, It's Yogi Bear!",
+        franchise: ["Hanna-Barbera Film Era"],
+        director: "Joseph Barbera & William Hanna",
+        releaseDate: "1964-06-03",
+    },
+    {
+        title: "The Man Called Flinstone",
+        franchise: ["Hanna-Barbera Film Era"],
+        director: "Joseph Barbera & William Hanna",
+        releaseDate: "1966-08-03",
+    },
+    {
+        title: "Jetsons: The Movie",
+        franchise: ["Hanna-Barbera Film Era"],
+        director: "Joseph Barbera & William Hanna",
+        releaseDate: "1990-07-06",
+    },
+    {
+        title: "The Flintstones",
+        franchise: ["Hanna-Barbera Film Era"],
+        director: "Brian Levant",
+        releaseDate: "1994-05-27",
+    },
+    {
+        title: "The Flintstones in Viva Rock Vegas",
+        franchise: ["Hanna-Barbera Film Era"],
+        director: "Brian Levant",
+        releaseDate: "2000-04-28",
+    },
+    {
+        title: "Scooby-Doo",
+        franchise: ["Hanna-Barbera Film Era"],
+        director: "Raja Gosnell",
+        releaseDate: "2002-06-14",
+    },
+    {
+        title: "The Powerpuff Girls Movie",
+        franchise: ["Hanna-Barbera Film Era"],
+        director: "Craig McCracken",
+        releaseDate: "2002-07-03",
+    },
+    {
+        title: "Scooby-Doo 2: Monsters Unleashed",
+        franchise: ["Hanna-Barbera Film Era"],
+        director: "Raja Gosnell",
+        releaseDate: "2004-03-26",
+    },
+    {
+        title: "Yogi Bear",
+        franchise: ["Hanna-Barbera Film Era"],
+        director: "Eric Brevig",
+        releaseDate: "2010-12-17",
+    },
+    {
+        title: "Top Cat: The Movie",
+        franchise: ["Hanna-Barbera Film Era"],
+        director: "Alberto Mar",
+        releaseDate: "2011-09-16",
+    },
+    {
+        title: "Top Cat Begins",
+        franchise: ["Hanna-Barbera Film Era"],
+        director: "Andres Couturier",
+        releaseDate: "2015-10-30",
+    },
+    {
+        title: "Scoob!",
+        franchise: ["Hanna-Barbera Film Era"],
+        director: "Tony Cervone",
+        releaseDate: "2020-05-15",
+    },
+    {
+        title: "Pokemon: The First Movie - Mewtwo Strikes Back",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "1998-07-18",
+    },
+    {
+        title: "Pokemon the Movie 2000: The Power of One",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "1999-07-17",
+    },
+    {
+        title: "Pokemon 3: The Movie - Spell of the Unown",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2000-07-08",
+    },
+    {
+        title: "Pokemon 4Ever: Celebi - Voice of the Forest",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2001-07-07",
+    },
+    {
+        title: "Pokemon Heroes: Latios and Latias",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2002-07-13",
+    },
+    {
+        title: "Jirachi, Wish Maker",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2003-07-19",
+    },
+    {
+        title: "Destiny Deoxys",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2004-07-17",
+    },
+    {
+        title: "Lucario and the Mystery of Mew",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2005-07-16",
+    },
+    {
+        title: "Pokemon Ranger and the Temple of the Sea",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2006-07-15",
+    },
+    {
+        title: "The Rise of Darkrai",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2007-07-14",
+    },
+    {
+        title: "Giratina and the Sky Warrior",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2008-07-19",
+    },
+    {
+        title: "Arceus and the Jewel of Life",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2009-07-18",
+    },
+    {
+        title: "Zoroark: Master of Illusions",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2010-07-10",
+    },
+    {
+        title: "Black - Victini and Reshiram",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2011-07-16",
+    },
+    {
+        title: "White - Victini and Zekrom",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2011-07-16",
+    },
+    {
+        title: "Kyurem vs. the Sword of Justice",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2012-07-14",
+    },
+    {
+        title: "Genesect and the Legend Awakened",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2013-07-13",
+    },
+    {
+        title: "Diancie and the Cocoon of Destruction",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2014-07-19",
+    },
+    {
+        title: "Hoopa and the Clash of Ages",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2015-07-18",
+    },
+    {
+        title: "Volcanion and the Mechanical Marvel",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2016-07-16",
+    },
+    {
+        title: "I Choose You!",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2017-07-15",
+    },
+    {
+        title: "The Power of Us",
+        franchise: ["Pokemon"],
+        director: "Tetsuo Yajima",
+        releaseDate: "2018-07-13",
+    },
+    {
+        title: "Mewtwo Strikes Back: Evolution",
+        franchise: ["Pokemon"],
+        director: "Kunihiko Yuyama",
+        releaseDate: "2019-07-12",
+    },
+    {
+        title: "Secrets of the Jungle",
+        franchise: ["Pokemon"],
+        director: "Tetsuo Yajima",
+        releaseDate: "2020-12-25",
+    },
+    {
+        title: "Detective Pikachu",
+        franchise: ["Pokemon"],
+        director: "Rob Letterman",
+        releaseDate: "2019-05-03",
+    },
+    {
+        title: "Transformers",
+        franchise: ["Transformers"],
+        director: "Michael Bay",
+        releaseDate: "2007-07-03"
+    },
+    {
+        title: "Transformers: Revenge of the Fallen",
+        franchise: ["Transformers"],
+        director: "Michael Bay",
+        releaseDate: "2009-06-24"
+    },
+    {
+        title: "Transformers: Dark of the Moon",
+        franchise: ["Transformers"],
+        director: "Michael Bay",
+        releaseDate: "2011-06-29"
+    },
+    {
+        title: "Transformers: Age of Extinction",
+        franchise: ["Transformers"],
+        director: "Michael Bay",
+        releaseDate: "2014-06-27"
+    },
+    {
+        title: "Transformers: The Last Knight",
+        franchise: ["Transformers"],
+        director: "Michael Bay",
+        releaseDate: "2017-06-21"
+    },
+    {
+        title: "Bumblebee",
+        franchise: ["Transformers"],
+        director: "Travis Knight",
+        releaseDate: "2018-12-21"
+    },
+    {
+        title: "Transformers: Rise of the Beasts",
+        franchise: ["Transformers"],
+        director: "Steven Caple Jr.",
+        releaseDate: "2023-06-09"
+    },
+    {
+        title: "Meet the Parents",
+        franchise: ["Meet the Parents"],
+        director: "Jay Roach",
+        releaseDate: "2000-10-06"
+    },
+    {
+        title: "Meet the Fockers",
+        franchise: ["Meet the Parents"],
+        director: "Jay Roach",
+        releaseDate: "2004-12-22"
+    },
+    {
+        title: "Little Fockers",
+        franchise: ["Meet the Parents"],
+        director: "Paul Weitz",
+        releaseDate: "2010-12-22"
+    },
+    {
+        title: "Focker In-Law",
+        franchise: ["Meet the Parents"],
+        director: "John Hamburg",
+        releaseDate: "2026-11-25"
+    },
+    {
+        title: "Teenage Mutant Ninja Turtles",
+        franchise: ["Teenage Mutant Ninja Turtles"],
+        director: "Steve Barron",
+        releaseDate: "1990-03-30"
+    },
+    {
+        title: "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+        franchise: ["Teenage Mutant Ninja Turtles"],
+        director: "Michael Pressman",
+        releaseDate: "1991-03-22"
+    },
+    {
+        title: "Teenage Mutant Ninja Turtles III",
+        franchise: ["Teenage Mutant Ninja Turtles"],
+        director: "Stuart Gillard",
+        releaseDate: "1993-03-19"
+    },
+    {
+        title: "TMNT",
+        franchise: ["Teenage Mutant Ninja Turtles"],
+        director: "Kevin Munroe",
+        releaseDate: "2007-03-23"
+    },
+    {
+        title: "Teenage Mutant Ninja Turtles",
+        franchise: ["Teenage Mutant Ninja Turtles"],
+        director: "Jonathan Liebesman",
+        releaseDate: "2014-08-08"
+    },
+    {
+        title: "Teenage Mutant Ninja Turtles: Out of the Shadows",
+        franchise: ["Teenage Mutant Ninja Turtles"],
+        director: "Dave Green",
+        releaseDate: "2016-06-03"
+    },
+    {
+        title: "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+        franchise: ["Teenage Mutant Ninja Turtles"],
+        director: "Jeff Rowe",
+        releaseDate: "2023-08-02"
+    },
+    {
+        title: "Turtles Forever",
+        franchise: ["Teenage Mutant Ninja Turtles"],
+        director: "Roy Burdine & Lloyd Goldfine",
+        releaseDate: "2009-11-21"
+    },
+    {
+        title: "Batman vs. Teenage Mutant Ninja Turtles",
+        franchise: ["Teenage Mutant Ninja Turtles", "Batman"],
+        director: "Jake Castorena",
+        releaseDate: "2019-03-31"
+    },
+    {
+        title: "Rise of the Teenage Mutant Ninja Turtles: The Movie",
+        franchise: ["Teenage Mutant Ninja Turtles"],
+        director: "Andy Suriano & Ant Ward",
+        releaseDate: "2022-08-05"
+    },
+    {
+        title: "Scrooge",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Henry Edwards",
+        releaseDate: "1935-11-26"
+    },
+    {
+        title: "A Christmas Carol",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Edwin L. Marin",
+        releaseDate: "1938-12-16"
+    },
+    {
+        title: "Scrooge",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Brian Desmond Hurst",
+        releaseDate: "1951-11-22"
+    },
+    {
+        title: "Scrooge",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Ronald Neame",
+        releaseDate: "1970-11-05"
+    },
+    {
+        title: "Christmas Carol: The Movie",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Jimmy T. Murakami",
+        releaseDate: "2001-09-15"
+    },
+    {
+        title: "Disney's A Christmas Carol",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Robert Zemeckis",
+        releaseDate: "2009-11-03"
+    },
+    {
+        title: "A Christmas Carol",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Clive Donner",
+        releaseDate: "1984-12-17"
+    },
+    {
+        title: "A Christmas Carol",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Jacqui Morris",
+        releaseDate: "2020-11-20"
+    },
+    {
+        title: "Ebenezer",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Ti West",
+        releaseDate: "2026-11-01"
+    },
+    {
+        title: "Scrooged",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Richard Donner",
+        releaseDate: "1988-11-23"
+    },
+    {
+        title: "A Christmas Carol",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "David Hugh Jones",
+        releaseDate: "1999-12-05"
+    },
+    {
+        title: "A Christmas Carol",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Stan Phillips",
+        releaseDate: "1997-11-04"
+    },
+    {
+        title: "Scrooge & Marley",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Richard Knight Jr. & Peter Neville",
+        releaseDate: "2012-11-21"
+    },
+    {
+        title: "Spirited",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Sean Anders",
+        releaseDate: "2022-11-11"
+    },
+    {
+        title: "A Christmas Carol",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "David Izatt",
+        releaseDate: "2018-12-16"
+    },
+    {
+        title: "A Christmas Carol",
+        franchise: ["Charles Dickens' A Christmas Carol"],
+        director: "Tom Cairns",
+        releaseDate: "2018-12-11"
+    },
+    {
+        title: "Iron Man",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Jon Favreau",
+        releaseDate: "2008-05-02"
+    },
+    {
+        title: "The Incredible Hulk",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Louis Leterrier",
+        releaseDate: "2008-06-13"
+    },
+    {
+        title: "Iron Man 2",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Jon Favreau",
+        releaseDate: "2010-05-07"
+    },
+    {
+        title: "Thor",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Kenneth Branagh",
+        releaseDate: "2011-05-06"
+    },
+    {
+        title: "Captain America: The First Avenger",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Joe Johnston",
+        releaseDate: "2011-07-22"
+    },
+    {
+        title: "The Avengers",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Joss Whedon",
+        releaseDate: "2012-05-04"
+    },
+    {
+        title: "Iron Man 3",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Shane Black",
+        releaseDate: "2013-05-03"
+    },
+    {
+        title: "Thor: The Dark World",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Alan Taylor",
+        releaseDate: "2013-11-08"
+    },
+    {
+        title: "Captain America: The Winter Soldier",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Anthony & Joe Russo",
+        releaseDate: "2014-04-04"
+    },
+    {
+        title: "Guardians of the Galaxy",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "James Gunn",
+        releaseDate: "2014-08-01"
+    },
+    {
+        title: "Avengers: Age of Ultron",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Joss Whedon",
+        releaseDate: "2015-05-01"
+    },
+    {
+        title: "Ant-Man",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Peyton Reed",
+        releaseDate: "2015-07-17"
+    },
+    {
+        title: "Captain America: Civil War",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Anthony & Joe Russo",
+        releaseDate: "2016-05-06"
+    },
+    {
+        title: "Doctor Strange",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Scott Derrickson",
+        releaseDate: "2016-11-04"
+    },
+    {
+        title: "Guardians of the Galaxy Vol. 2",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "James Gunn",
+        releaseDate: "2017-05-05"
+    },
+    {
+        title: "Thor: Ragnarok",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Taika Waititi",
+        releaseDate: "2017-11-03"
+    },
+    {
+        title: "Black Panther",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Ryan Coogler",
+        releaseDate: "2018-02-16"
+    },
+    {
+        title: "Avengers: Infinity War",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Anthony & Joe Russo",
+        releaseDate: "2018-04-27"
+    },
+    {
+        title: "Ant-Man and the Wasp",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Peyton Reed",
+        releaseDate: "2018-07-06"
+    },
+    {
+        title: "Captain Marvel",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Anna Boden & Ryan Fleck",
+        releaseDate: "2019-03-08"
+    },
+    {
+        title: "Avengers: Endgame",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Anthony & Joe Russo",
+        releaseDate: "2019-04-26"
+    },
+    {
+        title: "Black Widow",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Cate Shortland",
+        releaseDate: "2021-07-09"
+    },
+    {
+        title: "Shang-Chi and the Legend of the Ten Rings",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Destin Daniel Cretton",
+        releaseDate: "2021-09-03"
+    },
+    {
+        title: "Eternals",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Chloe Zhao",
+        releaseDate: "2021-11-05"
+    },
+    {
+        title: "Doctor Strange in the Multiverse of Madness",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Sam Raimi",
+        releaseDate: "2022-05-06"
+    },
+    {
+        title: "Thor: Love and Thunder",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Taika Waititi",
+        releaseDate: "2022-07-08"
+    },
+    {
+        title: "Black Panther: Wakanda Forever",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Ryan Coogler",
+        releaseDate: "2022-11-11"
+    },
+    {
+        title: "Ant-Man and the Wasp: Quantumania",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Peyton Reed",
+        releaseDate: "2023-02-17"
+    },
+    {
+        title: "Guardians of the Galaxy Vol. 3",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "James Gunn",
+        releaseDate: "2023-05-05"
+    },
+    {
+        title: "The Marvels",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Nia DaCosta",
+        releaseDate: "2023-11-10"
+    },
+    {
+        title: "Captain America: Brave New World",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Julius Onah",
+        releaseDate: "2025-02-14"
+    },
+    {
+        title: "Thunderbolts",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Jake Schreier",
+        releaseDate: "2025-05-02"
+    },
+    {
+        title: "The Fantastic Four: First Steps",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Matt Shakman",
+        releaseDate: "2025-07-25"
+    },
+    {
+        title: "Avengers: Doomsday",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Anthony & Joe Russo",
+        releaseDate: "2026-12-18"
+    },
+    {
+        title: "Avengers: Secret Wars",
+        franchise: ["Marvel Cinematic Universe"],
+        director: "Anthony & Joe Russo",
+        releaseDate: "2027-12-17"
+    },
+    {
+        title: "The Bourne Identity",
+        franchise: ["The Bourne Identity"],
+        director: "Doug Liman",
+        releaseDate: "2002-06-14",
+    },
+    {
+        title: "The Bourne Supremacy",
+        franchise: ["The Bourne Identity"],
+        director: "Paul Greengrass",
+        releaseDate: "2004-07-23",
+    },
+    {
+        title: "The Bourne Ultimatum",
+        franchise: ["The Bourne Identity"],
+        director: "Paul Greengrass",
+        releaseDate: "2007-08-03",
+    },
+    {
+        title: "The Bourne Legacy",
+        franchise: ["The Bourne Identity"],
+        director: "Tony Gilroy",
+        releaseDate: "2012-08-10",
+    },
+    {
+        title: "Jason Bourne",
+        franchise: ["The Bourne Identity"],
+        director: "Paul Greengrass",
+        releaseDate: "2016-07-29",
+    },
 ];
 
 export default movieDb;
