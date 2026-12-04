@@ -998,7 +998,7 @@ const movieDb = [
     {
         title: "Justice League",
         franchise: ["Batman", "Superman"],
-        director: "Zack Snyder",
+        director: "Zack Snyder & Joss Whedon",
         releaseDate: "2017-11-13"
     },
     {
@@ -4079,6 +4079,72 @@ const movieDb = [
         director: "Paul Greengrass",
         releaseDate: "2016-07-29",
     },
+    {
+        title: "Superman and the Mole Men",
+        franchise: ["Superman"],
+        director: "Lee Sholem",
+        releaseDate: "1951-11-06"
+    },
+    {
+        title: "Superman",
+        franchise: ["Superman"],
+        director: "Richard Donner",
+        releaseDate: "1978-12-15"
+    },
+    {
+        title: "Superman II",
+        franchise: ["Superman"],
+        director: "Richard Donner & Richard Lester",
+        releaseDate: "1981-06-19"
+    },
+    {
+        title: "Superman III",
+        franchise: ["Superman"],
+        director: "Richard Lester",
+        releaseDate: "1983-06-17"
+    },
+    {
+        title: "Supergirl",
+        franchise: ["Superman"],
+        director: "Jeannot Szwarc",
+        releaseDate: "1984-11-21"
+    },
+    {
+        title: "Superman IV: The Quest for Peace",
+        franchise: ["Superman"],
+        director: "Sidney J. Furie",
+        releaseDate: "1987-07-24"
+    },
+    {
+        title: "Superman Returns",
+        franchise: ["Superman"],
+        director: "Bryan Singer",
+        releaseDate: "2006-06-28"
+    },
+    {
+        title: "Man of Steel",
+        franchise: ["Superman"],
+        director: "Zack Snyder",
+        releaseDate: "2013-06-14"
+    },
+    {
+        title: "Superman",
+        franchise: ["Superman"],
+        director: "James Gunn",
+        releaseDate: "2025-07-11"
+    },
+    {
+        title: "Supergirl",
+        franchise: ["Superman"],
+        director: "Craig Gillespie",
+        releaseDate: "2026-06-26"
+    },
+    {
+        title: "Man of Tomorrow",
+        franchise: ["Superman"],
+        director: "James Gunn",
+        releaseDate: "2027-07-09"
+    }
 ];
 
 export default movieDb;
